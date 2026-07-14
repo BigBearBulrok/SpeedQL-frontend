@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page:      #0d0d12;
+  --bg-panel:     #141419;
+  --bg-input:     #1c1c26;
+  --border:       rgba(255,255,255,0.06);
+  --border-mid:   rgba(255,255,255,0.1);
+  --text-base:    #e0e0ec;
+  --text-muted:   #50506a;
+  --accent:       #a855f7;
+  --accent-deep:  #7c3aed;
+  --accent-fg:    #ffffff;
+  --user-msg-bg:  #2d1b58;
+  --user-msg-fg:  #ede9fe;
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.4);
+  --shadow-md:    0 4px 24px rgba(0,0,0,0.5);
+}
+
+[data-theme="light"] {
+  --bg-page:      #f3f3f8;
+  --bg-panel:     #ffffff;
+  --bg-input:     #ebebf2;
+  --border:       rgba(0,0,0,0.06);
+  --border-mid:   rgba(0,0,0,0.12);
+  --text-base:    #1a1a2e;
+  --text-muted:   #7272a0;
+  --accent:       #7c3aed;
+  --accent-deep:  #6d28d9;
+  --accent-fg:    #ffffff;
+  --user-msg-bg:  #7c3aed;
+  --user-msg-fg:  #ffffff;
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md:    0 4px 24px rgba(0,0,0,0.1);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-base);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Thin scrollbars */
+::-webkit-scrollbar          { width: 4px; height: 4px; }
+::-webkit-scrollbar-track    { background: transparent; }
+::-webkit-scrollbar-thumb    { background: var(--border-mid); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* Textarea auto-grow helper */
+textarea { field-sizing: content; }
